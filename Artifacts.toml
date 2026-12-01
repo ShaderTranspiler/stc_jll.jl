@@ -1,64 +1,64 @@
 [[stc]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "04b8609dce6ceeebf06aaa5b0cd579bb2d8a006c"
+git-tree-sha1 = "d6f30efe6f3d91da480812830753ad6d7c44a28f"
 julia_version = "1.12.0"
 libc = "glibc"
 os = "linux"
 
     [[stc.download]]
-    sha256 = "e55a38bb6de5533df427cdbfa14b76a58d6adb9f863ddf37542aaef929d39ce8"
-    url = "https://github.com/ShaderTranspiler/stc/releases/download/v0.11.0-rc.2/stc_jll.v0.11.0-rc.2.aarch64-linux-gnu-cxx11-julia_version+1.12.0.tar.gz"
+    sha256 = "5d06c10a9759f57a8cb3f0164bb52519ffce28bfd3a1c039e2d9d2fdf0c7fb05"
+    url = "https://github.com/ShaderTranspiler/stc/releases/download/v0.11.0/stc_jll.v0.11.0.aarch64-linux-gnu-cxx11-julia_version+1.12.0.tar.gz"
 [[stc]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "51ffb8487590b2ecef26d6074a620d0f654c4dce"
+git-tree-sha1 = "0c6cd588d3b37ac896a877619844fd90309b9fc8"
 julia_version = "1.13.0"
 libc = "glibc"
 os = "linux"
 
     [[stc.download]]
-    sha256 = "ac373738ab723c0839d9ca418af3d365338ad1ac644a4457e55d557a98fd0ca7"
-    url = "https://github.com/ShaderTranspiler/stc/releases/download/v0.11.0-rc.2/stc_jll.v0.11.0-rc.2.aarch64-linux-gnu-cxx11-julia_version+1.13.0.tar.gz"
+    sha256 = "d570810200579cc338d1dcbfc85441332adde69b632274c614739cc8acc733b2"
+    url = "https://github.com/ShaderTranspiler/stc/releases/download/v0.11.0/stc_jll.v0.11.0.aarch64-linux-gnu-cxx11-julia_version+1.13.0.tar.gz"
 [[stc]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "88ab9687d032f98968590e319f7d466c98a1388f"
+git-tree-sha1 = "82692444ea5b3aecf6343f12a10ead6fdfc364ce"
 julia_version = "1.12.0"
 libc = "glibc"
 os = "linux"
 
     [[stc.download]]
-    sha256 = "d1a7b6f192e6e82693bf00a92191cafbcb858fc2b7a5faad8ca7cc09b0acda53"
-    url = "https://github.com/ShaderTranspiler/stc/releases/download/v0.11.0-rc.2/stc_jll.v0.11.0-rc.2.x86_64-linux-gnu-cxx11-julia_version+1.12.0.tar.gz"
+    sha256 = "6daba0e89c34edf198716479f7d1e8dd43a8b926efb467d2ea45b0ac226d4b31"
+    url = "https://github.com/ShaderTranspiler/stc/releases/download/v0.11.0/stc_jll.v0.11.0.x86_64-linux-gnu-cxx11-julia_version+1.12.0.tar.gz"
 [[stc]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "671dd50c0a7dbca8203a2c72fc69c9aa68106f74"
+git-tree-sha1 = "2c1c6e27af5285870b34fa68448d6feb83210012"
 julia_version = "1.13.0"
 libc = "glibc"
 os = "linux"
 
     [[stc.download]]
-    sha256 = "005411665492e1bf53deba133ce7d06b32b2a2b1a5022d9f399e2bf68800d50d"
-    url = "https://github.com/ShaderTranspiler/stc/releases/download/v0.11.0-rc.2/stc_jll.v0.11.0-rc.2.x86_64-linux-gnu-cxx11-julia_version+1.13.0.tar.gz"
+    sha256 = "e941ca9725584a99ee3ccc562b1f7fb9a8c4d8de594b3434354080eaa1a561b3"
+    url = "https://github.com/ShaderTranspiler/stc/releases/download/v0.11.0/stc_jll.v0.11.0.x86_64-linux-gnu-cxx11-julia_version+1.13.0.tar.gz"
 [[stc]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "0220f88517f4d81bc23188fc20eab9dbfc29d285"
+git-tree-sha1 = "26688b0492f540e31345b5dc5421c80cd45681c8"
 julia_version = "1.12.0"
 os = "windows"
 
     [[stc.download]]
-    sha256 = "1459a1ef8497df9bd30af511ecb2b6a2269974a04126ea6c7ea843d183d4a687"
-    url = "https://github.com/ShaderTranspiler/stc/releases/download/v0.11.0-rc.2/stc_jll.v0.11.0-rc.2.x86_64-w64-mingw32-cxx11-julia_version+1.12.0.tar.gz"
+    sha256 = "2163c06523fc0f7968c62ac93d183fb9031dff7be4cbfc0074ea089a5a573a05"
+    url = "https://github.com/ShaderTranspiler/stc/releases/download/v0.11.0/stc_jll.v0.11.0.x86_64-w64-mingw32-cxx11-julia_version+1.12.0.tar.gz"
 [[stc]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "3feee637dd4662986f7358d6cc2348d79045b8b3"
+git-tree-sha1 = "e04c1039501fbe751e728302a433532fd80461db"
 julia_version = "1.13.0"
 os = "windows"
 
     [[stc.download]]
-    sha256 = "949a4fd5736e7f7a5a72406c0231eebbd46b3aabf10704122442885609505441"
-    url = "https://github.com/ShaderTranspiler/stc/releases/download/v0.11.0-rc.2/stc_jll.v0.11.0-rc.2.x86_64-w64-mingw32-cxx11-julia_version+1.13.0.tar.gz"
+    sha256 = "ad10547071defa1e5e38f0d97a7422e0dc0d5a861a987a2a64f72068f8a8d414"
+    url = "https://github.com/ShaderTranspiler/stc/releases/download/v0.11.0/stc_jll.v0.11.0.x86_64-w64-mingw32-cxx11-julia_version+1.13.0.tar.gz"
